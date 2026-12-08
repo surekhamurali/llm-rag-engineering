@@ -1,0 +1,22 @@
+[
+    {
+        "filename": "computer_vision.txt",
+        "chunk_id": 0,
+        "text": "Computer vision enables machines to understand and interpret visual information from images and videos. Object detection identifies objects in an image and predicts their bounding box coordinates. YOLO is a popular real-time object detection algorithm. It predicts object locations and classes efficiently. Image segmentation assigns a class label to each pixel in an image."
+    },
+    {
+        "filename": "python.txt",
+        "chunk_id": 0,
+        "text": "Python is a popular programming language used in software development, automation, data science, and artificial intelligence. Python supports object-oriented programming, functional programming, and procedural programming. Python libraries such as NumPy, Pandas, and Scikit-learn are widely used in machine learning."
+    },
+    {
+        "filename": "machine_learning.txt",
+        "chunk_id": 0,
+        "text": "Machine learning is a branch of artificial intelligence. It enables computers to learn patterns from data without explicitly programming every rule. Supervised learning uses labelled training data. Unsupervised learning discovers patterns in unlabelled data. Deep learning is a subset of machine learning that uses neural networks with multiple layers."
+    },
+    {
+        "filename": "rag.txt",
+        "chunk_id": 0,
+        "text": "Retrieval Augmented Generation is commonly called RAG. RAG combines information retrieval with large language models. The retrieval component searches a knowledge base for relevant information. Documents are split into chunks and converted into embeddings. A vector database stores embeddings and enables semantic similarity search. The retrieved information is passed to an LLM to generate a context-aware answer."
+    }
+]

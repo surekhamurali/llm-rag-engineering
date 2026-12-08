@@ -1,0 +1,14 @@
+Retrieval Augmented Generation is commonly called RAG.
+
+RAG combines information retrieval with large language models.
+
+The retrieval component searches a knowledge base
+for relevant information.
+
+Documents are split into chunks and converted into embeddings.
+
+A vector database stores embeddings and enables
+semantic similarity search.
+
+The retrieved information is passed to an LLM
+to generate a context-aware answer.

@@ -1,0 +1,11 @@
+Computer vision enables machines to understand
+and interpret visual information from images and videos.
+
+Object detection identifies objects in an image
+and predicts their bounding box coordinates.
+
+YOLO is a popular real-time object detection algorithm.
+It predicts object locations and classes efficiently.
+
+Image segmentation assigns a class label to each pixel
+in an image.

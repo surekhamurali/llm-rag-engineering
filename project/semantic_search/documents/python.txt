@@ -1,0 +1,9 @@
+Python is a popular programming language used in
+software development, automation, data science,
+and artificial intelligence.
+
+Python supports object-oriented programming,
+functional programming, and procedural programming.
+
+Python libraries such as NumPy, Pandas, and
+Scikit-learn are widely used in machine learning.
